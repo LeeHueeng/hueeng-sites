@@ -7,6 +7,7 @@
 |---|---|---|
 | jomhae.hueeng.com | `sites/jomhae/` | 이 저장소 |
 | hanjang.hueeng.com | `sites/hanjang/` | 이 저장소 |
+| deskbox.hueeng.com | `sites/deskbox/` | 이 저장소 (맥 앱 DeskBox 소개·지원 `/`·`/en/`, 개인정보 `/privacy/`·`/privacy/en/`. App Store Connect 의 지원·개인정보 URL 이 이 주소를 가리킨다) |
 | lastblock.hueeng.com | `sites/lastblock/` | 이 저장소 (게임 소개만. 지원·개인정보 문서는 게임 서버 `survival.hueeng.com/legal/`, `survival.hueeng.com/` 루트는 Cloudflare 리다이렉트 규칙으로 이 사이트) |
 | vidomaker.hueeng.com | `sites/vidomaker/` | 이 저장소 (뚝딱무비 앱 소개. 웹 편집기 `vido.hueeng.com`·약관 `vido-api.hueeng.com` 은 뚝딱무비 자체 배포) |
 | car.hueeng.com | `sites/car/` → 서브모듈 [LeeHueeng/simcha-site](https://github.com/LeeHueeng/simcha-site) | simcha-site 저장소 (GitHub Pages `leehueeng.github.io/simcha-site/` 도 같은 파일) |
@@ -30,7 +31,7 @@ git push (서브모듈 원본 main) → 서버 hueeng-sites-sync.timer → /opt/
 
 - `/opt/hueeng-sites` — 이 저장소 clone(서브모듈 포함). 손으로 파일을 고치지 않는다(다음 동기화가 되돌린다).
 - 컨테이너 `hueeng-sites-web` (`compose.yaml`) — `127.0.0.1:3108`, 읽기 전용, 96MB. 설정은 **디렉터리**로 마운트한다(파일 단위 마운트는 git 이 파일을 새로 쓰면 옛 내용을 계속 본다).
-- 공개 경로: 주 cloudflared(systemd) `/etc/cloudflared/config.yml` ingress — 일곱 호스트 → `http://localhost:3108`.
+- 공개 경로: 주 cloudflared(systemd) `/etc/cloudflared/config.yml` ingress — 여덟 호스트 → `http://localhost:3108`.
 - 러너: `/opt/actions-runner-hueeng-sites` (서비스 `actions.runner.LeeHueeng-hueeng-sites.lxc101-sites`, 라벨 `self-hosted,homelab,sites`).
 - 타이머: `ops/hueeng-sites-sync.{service,timer}` 를 `/etc/systemd/system/` 에 복사해 `systemctl enable --now hueeng-sites-sync.timer`.
 - 감시: `/healthz`(Host 없이) — 홈랩 상태 페이지·HA 수집기가 본다. 외부 응답은 Prometheus blackbox 가 호스트별로 본다.
