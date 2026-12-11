@@ -149,7 +149,7 @@
   <p>Keep Awake only asks macOS not to let the display and the Mac sleep while it is on; it reads and sends no information.</p>
   <p>For Auto Shutdown, Shut Down and Restart are carried out by a script that you save yourself during “Set Up…”, which Omnibus runs at the time you set. The script asks macOS’s System Events to shut down or restart, and for that macOS asks whether “Omnibus” may control “System Events” (the Automation permission). Omnibus uses this script and permission only to shut down, restart or sleep this Mac. Sleep works without the setup; in that case Omnibus asks macOS power management directly.</p>
   <ul>
-    <li>The script is saved in your scripts folder (the Omnibus folder inside <code>~/Library/Application Scripts</code>). If you delete that file, Omnibus can no longer shut down or restart the Mac.</li>
+    <li>The script is saved in your scripts folder (<code>~/Library/Application Scripts/com.hueeng.deskbox</code>). If you delete that file, Omnibus can no longer shut down or restart the Mac.</li>
     <li>A schedule (what will happen and when) is not saved, so it is gone when you quit the app. Only your choices, such as the last action and time you picked, are stored in the app’s settings on this Mac.</li>
   </ul>
 

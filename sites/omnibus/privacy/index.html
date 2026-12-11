@@ -149,7 +149,7 @@
   <p>꺼짐 방지는 켜 둔 동안 화면과 Mac이 잠들지 않게 macOS에 요청할 뿐이며, 어떤 정보도 읽거나 보내지 않습니다.</p>
   <p>자동 종료의 Mac 끄기와 다시 시작은, 사용자가 ‘준비하기’에서 직접 저장한 스크립트를 정한 시간에 Omnibus가 실행해서 이뤄집니다. 이 스크립트는 macOS의 System Events에 끄기·다시 시작을 부탁하며, 이를 위해 macOS가 ‘Omnibus가 System Events를 제어하려고 합니다’라고 묻습니다(자동화 권한). Omnibus는 이 스크립트와 권한을 Mac을 끄거나 다시 시작하거나 재우는 데에만 씁니다. 잠자기는 준비 없이도 되며, 이때는 macOS의 전원 관리에 직접 부탁합니다.</p>
   <ul>
-    <li>스크립트는 사용자의 스크립트 폴더(<code>~/Library/Application Scripts</code> 안의 Omnibus 폴더)에 저장됩니다. 이 파일을 지우면 Omnibus는 Mac을 끄거나 다시 시작할 수 없습니다.</li>
+    <li>스크립트는 사용자의 스크립트 폴더(<code>~/Library/Application Scripts/com.hueeng.deskbox</code>)에 저장됩니다. 이 파일을 지우면 Omnibus는 Mac을 끄거나 다시 시작할 수 없습니다.</li>
     <li>예약(언제 무엇을 할지)은 저장하지 않으므로 앱을 끄면 사라집니다. 마지막으로 고른 동작과 시간 같은 선택만 이 Mac의 앱 설정에 저장됩니다.</li>
   </ul>
 
