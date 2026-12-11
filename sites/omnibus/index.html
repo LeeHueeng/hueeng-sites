@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script'">
+<title>Omnibus — Mac의 작은 도구를 한 대에 | 바탕화면 수납함·소품·창 전환·번역</title>
+<meta name="description" content="Omnibus는 바탕화면에 3D 수납함을 놓고, 메모·할 일·집중 타이머 같은 소품과 창 전환·번역·스크린샷 같은 도구를 한 앱에 모은 Mac 메뉴 막대 앱이에요. 무료로 받고, Pro는 한 번만 결제해요.">
+<link rel="canonical" href="https://omnibus.hueeng.com/">
+<link rel="alternate" hreflang="ko" href="https://omnibus.hueeng.com/">
+<link rel="alternate" hreflang="en" href="https://omnibus.hueeng.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://omnibus.hueeng.com/en/">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#FBF6EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15161A" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Omnibus">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://omnibus.hueeng.com/">
+<meta property="og:title" content="Omnibus — Mac의 작은 도구를 한 대에">
+<meta property="og:description" content="바탕화면 3D 수납함, 메모·할 일·타이머 소품, 창 전환·번역·스크린샷 도구를 한 앱에 모은 Mac 메뉴 막대 앱이에요.">
+<meta property="og:image" content="https://omnibus.hueeng.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="노란 버스에 서랍장·메모·타이머·번역·스크린샷 도구가 타고 있는 Omnibus 소개 그림">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Omnibus — Mac의 작은 도구를 한 대에">
+<meta name="twitter:description" content="바탕화면 3D 수납함, 메모·할 일·타이머 소품, 창 전환·번역·스크린샷 도구를 한 앱에 모은 Mac 메뉴 막대 앱이에요.">
+<meta name="twitter:image" content="https://omnibus.hueeng.com/assets/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hueeng.com/#organization","name":"후엥","alternateName":"Hueeng","url":"https://hueeng.com"},{"@type":"WebSite","@id":"https://omnibus.hueeng.com/#website","url":"https://omnibus.hueeng.com/","name":"Omnibus","inLanguage":"ko-KR","publisher":{"@id":"https://hueeng.com/#organization"}},{"@type":"SoftwareApplication","@id":"https://omnibus.hueeng.com/#app","name":"Omnibus","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 14 이상","description":"바탕화면에 3D 수납함을 놓고, 메모·할 일·집중 타이머 같은 소품과 창 전환·번역·스크린샷·캐시 정리 같은 도구를 한 앱에 모은 Mac 메뉴 막대 앱.","url":"https://omnibus.hueeng.com/","downloadUrl":"https://apps.apple.com/app/id6844397064","image":"https://omnibus.hueeng.com/assets/icon-512.png","screenshot":["https://omnibus.hueeng.com/assets/desk-ko.webp","https://omnibus.hueeng.com/assets/gadgets-ko.webp"],"inLanguage":["ko","en"],"publisher":{"@id":"https://hueeng.com/#organization"},"offers":[{"@type":"Offer","name":"Omnibus (무료)","price":"0","priceCurrency":"KRW"},{"@type":"Offer","name":"Omnibus Pro (한 번 구입)","price":"9900","priceCurrency":"KRW"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Omnibus 처음으로">
+      <img src="/assets/icon-192.png" width="34" height="34" alt="">
+      Omnibus
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a class="opt" href="#desktop">기능</a>
+      <a class="opt" href="#price">요금</a>
+      <a href="#help">도움말</a>
+      <a class="opt" href="/community/">커뮤니티</a>
+      <a class="lang" href="/en/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 첫 화면 -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-title">
+          <span class="eyebrow"><span class="pill">Mac</span> 메뉴 막대 앱 · macOS 14 이상</span>
+          <h1>작은 도구는<br class="m"> 모두 태우고,<br><span class="hl">바탕화면은 가볍게.</span></h1>
+        </div>
+        <div class="hero-copy">
+          <p class="lead">Omnibus는 메뉴 막대에 사는 Mac 앱이에요. 바탕화면에 3D 수납함을 놓고, 메모·할 일·타이머 같은 소품과 창 전환·번역·스크린샷 같은 도구를 한 앱에 모았어요.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://apps.apple.com/app/id6844397064">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M5 19.5h14"/></svg>
+              App Store에서 받기
+            </a>
+            <a class="btn btn-ghost" href="#route">노선 둘러보기</a>
+          </div>
+          <p class="fine">무료로 받아요 · macOS 14 이상 · Pro는 한 번만 결제</p>
+          <p class="name-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14M8 21v-3M16 21v-3"/><circle cx="8.5" cy="14.5" r="1"/><circle cx="15.5" cy="14.5" r="1"/></svg>
+            <span><b>이름이 왜 Omnibus냐면요.</b> 라틴어로 ‘모두를 위한’이라는 뜻이고, ‘버스’라는 말도 여기서 나왔어요. 여러 앱을 따로 깔 필요 없이, 한 대에 다 태웠어요.</span>
+          </p>
+        </div>
+
+        <div class="bus-stage">
+          <svg class="bus-svg" viewBox="0 0 660 252" role="img" aria-labelledby="bus-t">
+            <title id="bus-t">서랍장·메모·타이머·번역·스크린샷 도구를 태우고 바탕화면으로 가는 노란 버스</title>
+            <g class="bus-ride">
+              <rect class="b-roof" x="70" y="22" width="440" height="18" rx="9"/>
+              <rect class="b-body" x="30" y="34" width="580" height="168" rx="34"/>
+              <rect class="b-stripe" x="30" y="146" width="580" height="12"/>
+              <rect class="b-sign" x="462" y="38" width="120" height="16" rx="4"/>
+              <text class="b-sign-text" x="522" y="50.5" text-anchor="middle">바탕화면행</text>
+              <rect class="b-win" x="56" y="58" width="66" height="72" rx="13"/>
+              <rect class="b-win" x="136" y="58" width="66" height="72" rx="13"/>
+              <rect class="b-win" x="216" y="58" width="66" height="72" rx="13"/>
+              <rect class="b-win" x="296" y="58" width="66" height="72" rx="13"/>
+              <rect class="b-win" x="376" y="58" width="66" height="72" rx="13"/>
+              <rect class="b-door" x="458" y="60" width="58" height="130" rx="10"/>
+              <line class="b-door-line" x1="487" y1="62" x2="487" y2="188"/>
+              <path class="b-glass" d="M530 60h50c10 0 16 6 17 16l4 56h-71z"/>
+              <path class="b-mirror" d="M608 64c12 2 16 10 16 22"/>
+              <text class="b-name" x="200" y="188">OMNIBUS</text>
+              <rect class="b-tail" x="30" y="164" width="8" height="22" rx="3"/>
+              <circle class="b-head" cx="598" cy="172" r="8"/>
+              <rect class="b-bumper" x="572" y="194" width="44" height="12" rx="6"/>
+              <path class="b-arch" d="M104 202a36 36 0 0 1 72 0z"/>
+              <path class="b-arch" d="M492 202a36 36 0 0 1 72 0z"/>
+              <!-- 타고 있는 도구들 -->
+              <rect class="p-wood" x="71" y="75" width="36" height="34" rx="4"/>
+              <rect class="p-drawer" x="75" y="79" width="28" height="8" rx="2"/>
+              <rect class="p-drawer" x="75" y="89" width="28" height="8" rx="2"/>
+              <rect class="p-drawer" x="75" y="99" width="28" height="8" rx="2"/>
+              <rect class="p-gold" x="85" y="82" width="8" height="2.4" rx="1.2"/>
+              <rect class="p-gold" x="85" y="92" width="8" height="2.4" rx="1.2"/>
+              <rect class="p-gold" x="85" y="102" width="8" height="2.4" rx="1.2"/>
+              <rect class="p-wood" x="74" y="109" width="3" height="7"/>
+              <rect class="p-wood" x="101" y="109" width="3" height="7"/>
+              <g transform="rotate(-7 169 94)">
+                <rect class="p-note" x="151" y="76" width="36" height="36" rx="3"/>
+                <rect class="p-note-line" x="157" y="85" width="24" height="3" rx="1.5"/>
+                <rect class="p-note-line" x="157" y="92" width="20" height="3" rx="1.5"/>
+                <rect class="p-note-line" x="157" y="99" width="14" height="3" rx="1.5"/>
+              </g>
+              <circle class="p-face" cx="249" cy="94" r="21"/>
+              <circle class="p-ring" cx="249" cy="94" r="15" stroke-dasharray="66 100" transform="rotate(-90 249 94)"/>
+              <line class="p-hand" x1="249" y1="94" x2="256" y2="86"/>
+              <circle cx="249" cy="94" r="2.6" fill="#2B2B30"/>
+              <rect class="p-bubble" x="307" y="76" width="44" height="32" rx="9"/>
+              <path class="p-bubble" d="M317 106l-4 10 12-10z"/>
+              <text class="p-glyph" x="329" y="97" text-anchor="middle">가→A</text>
+              <rect class="p-dash" x="389" y="78" width="40" height="32" rx="3"/>
+              <circle class="p-sun" cx="400" cy="88" r="4"/>
+              <path class="p-hill" d="M391 108l10-10 7 6 6-5 13 9z"/>
+              <circle class="p-knob" cx="389" cy="78" r="3"/>
+              <circle class="p-knob" cx="429" cy="110" r="3"/>
+            </g>
+            <rect class="road" x="0" y="226" width="660" height="22" rx="6"/>
+            <line class="road-dash" x1="10" y1="237" x2="650" y2="237"/>
+            <g class="wheel"><circle class="w-tire" cx="140" cy="204" r="28"/><circle class="w-rim" cx="140" cy="204" r="14"/><path class="w-spoke" d="M140 194v20M130 204h20"/></g>
+            <g class="wheel"><circle class="w-tire" cx="528" cy="204" r="28"/><circle class="w-rim" cx="528" cy="204" r="14"/><path class="w-spoke" d="M528 194v20M518 204h20"/></g>
+          </svg>
+        </div>
+      </div>
+
+      <figure>
+        <div class="hero-shot">
+          <img src="/assets/desk-ko.webp" width="1600" height="972" fetchpriority="high" alt="Omnibus를 켠 바탕화면. 왼쪽에 모닥불, 가운데에 보석함·서랍장·옷장이 놓여 있고, 열린 ‘사진’ 서랍 위로 사진 파일 여섯 개가 펼쳐져 있어요. 오른쪽 위에 노란 메모, 화면 아래에는 도시 장면이 이어져요.">
+        </div>
+        <figcaption class="hero-cap">바탕화면에 놓인 수납함과 모닥불, 메모. 화면 아래 도시는 내 Mac 상태에 따라 자라요.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 노선도 -->
+  <nav class="route wrap" id="route" aria-labelledby="route-t">
+    <div class="route-card">
+      <div class="route-head">
+        <h2 id="route-t">노선도</h2>
+        <p>정류장을 누르면 그 기능으로 바로 가요.</p>
+      </div>
+      <ol class="stops">
+        <li><a href="#desktop"><span class="dot">1</span>바탕화면<small>수납함 · 장면</small></a></li>
+        <li><a href="#gadgets"><span class="dot">2</span>소품<small>메모 · 타이머</small></a></li>
+        <li><a href="#tidy"><span class="dot">3</span>정리<small>알아서 정리</small></a></li>
+        <li><a href="#tools"><span class="dot">4</span>도구<small>창 전환 · 번역</small></a></li>
+        <li><a href="#price"><span class="dot">5</span>요금<small>무료 · Pro</small></a></li>
+        <li><a href="#help"><span class="dot">6</span>도움말<small>자주 묻는 질문</small></a></li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- 1. 바탕화면 -->
+  <section class="section" id="desktop" aria-labelledby="desktop-t">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="stop-tag"><span class="num">1</span>바탕화면 정류장</span>
+        <h2 id="desktop-t">바탕화면에 가구를 놓아요</h2>
+        <p>파일은 3D 수납함에 넣고, 화면 아래에는 내 Mac 상태를 보여 주는 장면을 둬요.</p>
+      </header>
+
+      <article class="feature" data-feature="boxes">
+        <div class="split wide-left">
+          <div class="text">
+            <h3>수납함</h3>
+            <p>서랍장, 옷장, 보석함 같은 가구를 바탕화면에 놓고 파일을 넣어요. 서랍마다 이름표를 직접 붙일 수 있어요.</p>
+            <ul class="points">
+              <li>가구 마감 11종. 미드센추리 월넛부터 자개, 바우하우스까지 골라요.</li>
+              <li>모서리를 끌어 크기를 60–160%로 바꿔요.</li>
+              <li>위치 고정, 최상단에 두기도 돼요.</li>
+            </ul>
+          </div>
+          <figure class="drawer-shot">
+            <div class="shot"><img src="/assets/drawer-ko.webp" width="900" height="1155" loading="lazy" decoding="async" alt="서랍장의 ‘사진’ 서랍이 열려 있고, 위에 사진 파일 여섯 개가 펼쳐진 모습. 서랍에는 기획서·사진 같은 이름표가 붙어 있어요."></div>
+          </figure>
+        </div>
+        <div class="shot-pair">
+          <figure>
+            <div class="shot"><img src="/assets/finishes-ko.webp" width="1600" height="841" loading="lazy" decoding="async" alt="미드센추리 월넛, 스칸디나비안 오크, 자개, 단스, 바우하우스 등 가구 마감 11종의 서랍장과 보석함, 옷장"></div>
+            <figcaption>가구 마감 11종과 보석함·옷장</figcaption>
+          </figure>
+          <figure class="small">
+            <div class="shot"><img src="/assets/resize-ko.webp" width="340" height="355" loading="lazy" decoding="async" alt="크기 조정 중인 서랍장. 네 모서리에 손잡이가 있고 위에 ‘크기 100% · 원래대로 · 완료’ 막대가 떠 있어요."></div>
+            <figcaption>오른쪽 클릭 › 크기 조정</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="feature" data-feature="campfire">
+        <div class="fire">
+          <div class="shot"><img src="/assets/campfire.webp" width="460" height="490" loading="lazy" decoding="async" alt="돌로 둘러싼 모닥불"></div>
+          <div class="text">
+            <h3>모닥불</h3>
+            <p>필요 없는 파일은 모닥불에 떨어뜨려요. 휴지통으로 옮겨져요. 휴지통을 비우기 전에는 되살릴 수 있어요.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature" data-feature="scene">
+        <h3>화면 아래 장면</h3>
+        <p>화면 아래를 따라 작은 장면이 펼쳐져요. 장면은 내 Mac의 CPU, 메모리, 저장 공간, 배터리에 따라 움직여요.</p>
+        <div class="scenes">
+          <div class="scene">
+            <div class="scene-top"><h4>도시</h4><span class="tag free">무료</span></div>
+            <p>저장 공간이 찰수록 도시가 자라요. 밤에는 창문에 불이 켜져요.</p>
+            <div class="strip-label">낮</div>
+            <div class="strip"><img src="/assets/scene-city.webp" width="1800" height="178" loading="lazy" decoding="async" alt="낮의 도시 장면: 발전소, 여러 건물, 공사 중인 크레인, 길 위의 차"></div>
+            <div class="strip-label">밤</div>
+            <div class="strip"><img src="/assets/scene-city-night.webp" width="1800" height="195" loading="lazy" decoding="async" alt="밤의 도시 장면: 건물 창문에 불이 켜져 있어요"></div>
+            <ul class="legend">
+              <li><b>길 위의 차</b> CPU</li>
+              <li><b>발전소</b> 메모리</li>
+              <li><b>건물</b> 저장 공간</li>
+              <li><b>전지 탑</b> 배터리</li>
+            </ul>
+          </div>
+          <div class="scene">
+            <div class="scene-top"><h4>어항</h4><span class="tag">Pro · 스킨</span></div>
+            <p>저장 공간이 찰수록 산호가 자라요.</p>
+            <div class="strip"><img src="/assets/scene-aquarium.webp" width="1800" height="169" loading="lazy" decoding="async" alt="어항 장면: 산호와 물풀 사이로 물고기가 헤엄쳐요"></div>
+            <ul class="legend">
+              <li><b>물고기</b> CPU</li>
+              <li><b>거품</b> 메모리</li>
+              <li><b>산호</b> 저장 공간</li>
+              <li><b>물 높이</b> 배터리</li>
+            </ul>
+          </div>
+          <div class="scene">
+            <div class="scene-top"><h4>정원</h4><span class="tag">Pro · 스킨</span></div>
+            <p>저장 공간이 찰수록 나무와 꽃이 심어져요.</p>
+            <div class="strip"><img src="/assets/scene-garden.webp" width="1800" height="171" loading="lazy" decoding="async" alt="정원 장면: 나무와 해바라기, 꽃이 심어진 땅 위로 구름과 해가 떠 있어요"></div>
+            <ul class="legend">
+              <li><b>바람·나비</b> CPU</li>
+              <li><b>구름·비</b> 메모리</li>
+              <li><b>나무·꽃</b> 저장 공간</li>
+              <li><b>해의 높이</b> 배터리</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature" data-feature="menubar">
+        <div class="split">
+          <div class="text">
+            <h3>메뉴 막대</h3>
+            <p>CPU, 메모리, 저장 공간, 배터리를 메뉴 막대에서 바로 봐요. 누르면 자세한 값이 펼쳐져요.</p>
+            <p>기호는 고른 테마를 따라 바뀌고, 작은 마스코트처럼 움직여요.</p>
+            <div class="pills">
+              <figure><span>도시</span><img src="/assets/pill-city.webp" width="464" height="62" loading="lazy" decoding="async" alt="도시 테마 기호: 차 32%, 번개 68%, 건물 74%, 배터리 82%"></figure>
+              <figure><span>어항</span><img src="/assets/pill-aquarium.webp" width="464" height="62" loading="lazy" decoding="async" alt="어항 테마 기호: 물고기 18%, 거품 55%, 산호 70%, 물방울 82%"></figure>
+              <figure><span>정원</span><img src="/assets/pill-garden.webp" width="466" height="62" loading="lazy" decoding="async" alt="정원 테마 기호: 바람 24%, 구름 61%, 나무 82%, 해 82%"></figure>
+            </div>
+          </div>
+          <figure>
+            <div class="menubar-shot"><img src="/assets/menubar-ko.webp" width="702" height="360" loading="lazy" decoding="async" alt="메뉴 막대에서 펼친 상태: CPU(길 위의 차) 32%, 메모리(발전소) 68%, 저장공간(건물) 74%, 배터리(전지 탑) 82%"></div>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 2. 소품 -->
+  <section class="section" id="gadgets" aria-labelledby="gadgets-t">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="stop-tag"><span class="num">2</span>소품 정류장</span>
+        <h2 id="gadgets-t">꺼내 쓰고, 다 쓰면 넣어 둬요</h2>
+        <p>필요한 소품만 바탕화면에 꺼내 둬요.</p>
+      </header>
+
+      <article class="feature" data-feature="gadgets">
+        <figure>
+          <div class="shot"><img src="/assets/gadgets-ko.webp" width="1600" height="871" loading="lazy" decoding="async" alt="바탕화면에 꺼내 둔 소품들: D-day가 적힌 달력, 집중 타이머, 오늘 할 일, 노란 메모, 빗소리를 트는 라디오, 넘김 시계"></div>
+        </figure>
+        <div class="gadget-grid">
+          <div class="gadget"><h4>메모</h4><p>짧은 메모를 바탕화면에 붙여 둬요.</p></div>
+          <div class="gadget"><h4>할 일</h4><p>오늘 할 일을 적고 하나씩 지워요.</p></div>
+          <div class="gadget"><h4>집중 타이머</h4><p>집중, 짧은 휴식, 긴 휴식을 번갈아 돌리고 하루 목표를 정해요.</p></div>
+          <div class="gadget"><h4>음악 라디오</h4><p>빗소리 같은 잔잔한 소리나 유튜브 링크를 틀어요.</p></div>
+          <div class="gadget"><h4>넘김 시계·세계 시계</h4><p>숫자가 넘어가는 시계와 다른 도시의 시각.</p></div>
+          <div class="gadget"><h4>달력</h4><p>D-day를 넣고 남은 날을 세요.</p></div>
+        </div>
+        <div class="gadget battery">
+          <div>
+            <h4>배터리</h4>
+            <p>충전량, 남은 시간, 배터리 성능(%), 충전 횟수, 온도를 보여 줘요. 무선 마우스·키보드·트랙패드의 배터리도 함께 봐요. 배터리가 없는 Mac에서는 무선 기기 배터리를 보여 줘요.</p>
+          </div>
+          <figure>
+            <div class="shot"><img src="/assets/battery-ko.webp" width="599" height="477" loading="lazy" decoding="async" alt="배터리 소품: 64%, 충전 중 · 다 차기까지 47분, 성능 91%, 충전 횟수 213회, 온도 31°C"></div>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. 정리 -->
+  <section class="section" id="tidy" aria-labelledby="tidy-t">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="stop-tag"><span class="num">3</span>정리 정류장</span>
+        <h2 id="tidy-t">어질러진 바탕화면, 알아서 정리해요</h2>
+        <p>한 번 정해 두면 Omnibus가 파일을 서랍에 넣어 둬요.</p>
+      </header>
+
+      <div data-feature="tidy">
+        <div class="tidy-grid">
+          <div class="tidy-card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 14h5l1.5 2.5h5L16 14h5v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M12 3.5l1.2 3.3 3.3 1.2-3.3 1.2L12 12.5l-1.2-3.3L7.5 8l3.3-1.2z"/></svg></span>
+            <h4>바탕화면 치우기</h4>
+            <p>한 번 누르면 바탕화면 파일이 종류별로 서랍에 들어가요. 폴더와 앱은 그대로 둬요.</p>
+          </div>
+          <div class="tidy-card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <h4>스크린샷 모으기</h4>
+            <p>새로 찍은 스크린샷을 정해 둔 서랍으로 자동으로 옮겨요.</p>
+          </div>
+          <div class="tidy-card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v11"/><path d="M7.5 9.5 12 14l4.5-4.5"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></span>
+            <h4>오래된 다운로드</h4>
+            <p>정한 날수보다 오래된 다운로드를 서랍에 넣어요.</p>
+          </div>
+          <div class="tidy-card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></span>
+            <h4>잠자기 막기</h4>
+            <p>정한 시간 동안 Mac이 잠들지 않게 해요.</p>
+          </div>
+          <div class="tidy-card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M22 10.5v3"/><path d="M11.5 9 9.5 12.2h3l-2 3"/></svg></span>
+            <h4>충전 알림</h4>
+            <p>배터리가 80–100% 사이에서 정한 값까지 차면 알려 줘요. 알림만 주고, 충전을 멈추지는 않아요.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 도구 -->
+  <section class="section" id="tools" aria-labelledby="tools-t">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="stop-tag"><span class="num">4</span>도구 정류장</span>
+        <h2 id="tools-t">자주 쓰는 도구도 같이 타요</h2>
+        <p>하나씩 따로 깔던 작은 도구를 Omnibus 하나로 써요.</p>
+      </header>
+
+      <article class="feature" data-feature="switcher">
+        <div class="split">
+          <div class="text">
+            <h3>창 전환 <span class="keys"><kbd>⌥</kbd><kbd>⇥</kbd></span></h3>
+            <p>⌥를 누른 채 ⇥로 앱을 고르고, ⌥를 놓으면 그 앱으로 바뀌어요. 앱마다 가장 최근 창을 살아 있는 썸네일로 보여 줘요.</p>
+            <ul class="points">
+              <li>고르는 중에 Q를 누르면 그 앱을 끝내고, H를 누르면 가려요.</li>
+              <li>썸네일을 보려면 화면 기록 권한이 필요해요.</li>
+              <li>App Store 앱은 다른 앱의 창을 하나하나 다룰 수 없어요. 그래서 창이 아니라 앱 사이를 오가요.</li>
+            </ul>
+          </div>
+          <div class="mock" role="img" aria-label="창 전환 예시 화면: 문서, 사진, 표, 대화 썸네일 네 개가 나란히 있고 그중 하나가 골라져 있어요. 아래에 ⌥ 누른 채 ⇥ 고르기, Q 끝내기, H 가리기 안내가 있어요.">
+            <div class="sw-panel">
+              <span class="sw-sel"></span>
+              <div class="sw-tile"><div class="sw-thumb th-doc"><i></i><i></i><i></i><i></i></div><span>문서</span></div>
+              <div class="sw-tile"><div class="sw-thumb th-photo"><i></i><i></i><i></i><i></i><i></i><i></i></div><span>사진</span></div>
+              <div class="sw-tile"><div class="sw-thumb th-chart"><i></i><i></i><i></i><i></i><i></i></div><span>표</span></div>
+              <div class="sw-tile"><div class="sw-thumb th-chat"><i></i><i></i><i></i></div><span>대화</span></div>
+            </div>
+            <div class="sw-keys"><kbd>⌥</kbd> 누른 채 <kbd>⇥</kbd> 고르기 <span class="sep"></span><kbd>Q</kbd> 끝내기 <span class="sep"></span><kbd>H</kbd> 가리기</div>
+            <p class="mock-label">예시 화면</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature" data-feature="translate">
+        <div class="split">
+          <div class="text">
+            <h3>번역 <span class="keys"><kbd>⌘</kbd><kbd>C</kbd><kbd>⌘</kbd><kbd>C</kbd></span></h3>
+            <p>⌘C를 두 번 누르면 복사한 글을 번역해 보여 줘요. 바탕화면에 두고 쓰는 번역 소품도 있어요.</p>
+            <ul class="points">
+              <li>Apple의 번역 기능으로 이 Mac 안에서 번역해요. macOS 15 이상에서 쓸 수 있어요.</li>
+              <li>Omnibus는 번역할 글을 서버로 보내지 않아요.</li>
+            </ul>
+          </div>
+          <div class="mock" role="img" aria-label="번역 예시 화면: 영어 문장을 고르고 ⌘C를 두 번 누르면, 아래에 한국어 번역이 떠요.">
+            <div class="tr-doc">
+              <p><mark>The bus picks up every tool you need.</mark> Then it heads for your desktop.</p>
+              <div class="tr-keys"><kbd>⌘</kbd><kbd>C</kbd><kbd>⌘</kbd><kbd>C</kbd></div>
+            </div>
+            <div class="tr-pop">
+              <div class="tr-head"><span>영어</span><span>→</span><span>한국어</span></div>
+              <p>버스가 필요한 도구를 모두 태워 가요.</p>
+              <div class="tr-foot">이 Mac에서 번역</div>
+            </div>
+            <p class="mock-label">예시 화면</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature" data-feature="screenshot">
+        <div class="split">
+          <div class="text">
+            <h3>스크린샷 단축키</h3>
+            <p>영역, 창, 화면 전체를 찍어서 바로 서랍과 클립보드에 넣어요. 찍은 다음 파일을 찾으러 다닐 필요가 없어요.</p>
+          </div>
+          <div class="mock" role="img" aria-label="스크린샷 예시 화면: 창 위에 점선으로 찍을 영역을 고르고 있어요. 아래에 영역·창·화면 전체 버튼과, 서랍과 클립보드로 들어간다는 표시가 있어요.">
+            <div class="shot-screen">
+              <div class="shot-win"><i></i><i></i><i></i></div>
+              <div class="shot-sel"></div>
+            </div>
+            <div class="shot-modes"><span class="on">영역</span><span>창</span><span>화면 전체</span></div>
+            <div class="shot-flow"><span class="chip">서랍</span>+<span class="chip">클립보드</span></div>
+            <p class="mock-label">예시 화면</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature" data-feature="cache">
+        <div class="split">
+          <div class="text">
+            <h3>캐시 정리</h3>
+            <p>디스크 공간이 모자랄 때 써요. 앱마다 캐시가 얼마나 차지하는지 보여 주고, 무엇을 지울지는 직접 골라요.</p>
+          </div>
+          <div class="mock" role="img" aria-label="캐시 정리 예시 화면: 앱별 캐시 크기가 막대로 나오고, 고른 항목만 지울 수 있어요.">
+            <div class="panel">
+              <div class="panel-head"><b>캐시 정리</b><span>큰 것부터</span></div>
+              <ul class="rows">
+                <li class="on"><span class="box"></span>사진 편집 앱<span class="bar"><i class="w85"></i></span></li>
+                <li class="on"><span class="box"></span>브라우저<span class="bar"><i class="w60"></i></span></li>
+                <li><span class="box"></span>개발 도구<span class="bar"><i class="w45"></i></span></li>
+                <li><span class="box"></span>로그<span class="bar"><i class="w20"></i></span></li>
+              </ul>
+              <div class="panel-foot"><span>고른 것만 지워요</span><span class="mini-btn">지우기</span></div>
+            </div>
+            <p class="mock-label">예시 화면</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature" data-feature="ai">
+        <div class="split">
+          <div class="text">
+            <h3>AI 도구 사용량</h3>
+            <p>Claude Code, Codex, Gemini CLI가 이 Mac에 남긴 기록을 읽어 토큰 사용량을 보여 줘요. Grok이 있으면 Grok도 보여요.</p>
+            <p>오래 걸리는 작업이 끝나면 알림으로 알려 줘요.</p>
+          </div>
+          <div class="mock" role="img" aria-label="AI 도구 사용량 예시 화면: Claude Code, Codex, Gemini CLI의 토큰 사용량이 막대로 나오고, 작업이 끝났다는 알림이 떠 있어요.">
+            <div class="panel">
+              <div class="panel-head"><b>AI 사용량</b><span>토큰</span></div>
+              <ul class="rows no-box">
+                <li>Claude Code<span class="bar blue"><i class="w70"></i></span></li>
+                <li>Codex<span class="bar blue"><i class="w45"></i></span></li>
+                <li>Gemini CLI<span class="bar blue"><i class="w30"></i></span></li>
+              </ul>
+              <div class="panel-foot"><span>이 Mac의 기록에서 읽어요</span></div>
+            </div>
+            <div class="toast"><img src="/assets/icon-32.png" width="32" height="32" alt=""><div><b>Omnibus</b><span>오래 걸리던 작업이 끝났어요.</span></div></div>
+            <p class="mock-label">예시 화면</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. 요금 -->
+  <section class="section" id="price" aria-labelledby="price-t">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="stop-tag"><span class="num">5</span>요금 정류장</span>
+        <h2 id="price-t">요금은 간단해요</h2>
+        <p>무료로 받아서 써 보고, 더 필요하면 Pro를 한 번만 사면 돼요.</p>
+      </header>
+
+      <div class="plans">
+        <div class="plan">
+          <h3>무료</h3>
+          <div class="price">₩0</div>
+          <p>받아서 바로 써요. 무료 버전에는 이만큼 쓸 수 있어요.</p>
+          <ul class="limits">
+            <li><b>2개</b>수납함</li>
+            <li><b>3개</b>한 번에 꺼내 두는 소품</li>
+            <li><b>하루 50번</b>창 전환</li>
+            <li><b>하루 10번</b>번역</li>
+            <li><b>하루 10장</b>스크린샷</li>
+            <li><b>하루 1번</b>캐시 정리</li>
+            <li class="full"><b>도시</b>화면 아래 장면</li>
+          </ul>
+        </div>
+        <div class="plan pro">
+          <h3>Omnibus Pro <span class="tag">한 번 구입</span></h3>
+          <div class="price">₩9,900</div>
+          <p>한 번 사면 계속 써요.</p>
+          <ul class="points">
+            <li>모든 제한 없이 써요.</li>
+            <li>어항·정원 스킨이 들어 있어요.</li>
+            <li>가구 마감 11종을 모두 써요.</li>
+          </ul>
+          <div class="pro-strips">
+            <img src="/assets/scene-aquarium.webp" width="1800" height="169" loading="lazy" decoding="async" alt="어항 장면">
+            <img src="/assets/scene-garden.webp" width="1800" height="171" loading="lazy" decoding="async" alt="정원 장면">
+          </div>
+        </div>
+      </div>
+
+      <article class="feature skins">
+        <h3>스킨은 하나씩도 살 수 있어요</h3>
+        <p>스킨은 화면 아래 장면과 메뉴 막대 기호, 소품의 색을 함께 바꿔요. 스킨마다 ₩2,200이고, 도시는 무료예요.</p>
+        <figure>
+          <div class="shot"><img src="/assets/skins-ko.webp" width="1600" height="635" loading="lazy" decoding="async" alt="도시·어항·정원 스킨 비교: 스킨마다 메뉴 막대 기호, 집중 타이머와 시계·라디오 소품의 색, 화면 아래 장면이 달라요."></div>
+        </figure>
+        <ul class="skin-list">
+          <li>도시 <span>무료</span></li>
+          <li>어항 <span>₩2,200</span></li>
+          <li>정원 <span>₩2,200</span></li>
+        </ul>
+        <div class="soon-head"><h4>곧 나올 스킨</h4><span class="tag soon">준비 중</span><p>Pro에 들어 있지 않고, 나오면 따로 팔아요.</p></div>
+        <ul class="soon-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M3.8 16.8l16.4-9.6"/><path d="M9.6 4 12 6.3 14.4 4M9.6 20 12 17.7 14.4 20"/></svg>눈 오는 마을</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5"/><path d="M4.3 15.6c-1.5 2.2 3.2 2.5 8.3.6s8.8-5.4 8.3-7.8c-.3-1.2-1.9-1.5-4.1-1.1"/></svg>우주 정거장</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="16" cy="7" r="3"/><path d="M2 15c2 0 2-1.5 4-1.5S8 15 10 15s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M2 19.5c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/></svg>바닷가</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20 12 4.5 20.5 20z"/><path d="M9.6 20 12 15.2l2.4 4.8"/><path d="M2 20h20"/></svg>숲속 캠핑</li>
+        </ul>
+      </article>
+
+      <p class="restore">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/></svg>
+        <span>같은 Apple 계정을 쓰는 다른 Mac에서도 구입한 것을 복원할 수 있어요. 가격은 한국 App Store 기준이에요.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- 6. 도움말 -->
+  <section class="section" id="help" aria-labelledby="help-t">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="stop-tag"><span class="num">6</span>종점</span>
+        <h2 id="help-t">도움말</h2>
+        <p>자주 묻는 질문을 모았어요. 여기에 없으면 커뮤니티에 물어봐 주세요.</p>
+      </header>
+
+      <div class="faq">
+        <details>
+          <summary>서랍에 넣은 파일은 어디에 있나요?</summary>
+          <div class="a">
+            <p>앱 컨테이너 안의 <code>Documents/Omnibus</code> 폴더에 수납함·서랍별로 들어 있어요.</p>
+            <p><span class="path">설정 › 일반 › 보관 폴더</span>에서 ‘Finder에서 보기’를 누르면 바로 열려요.</p>
+          </div>
+        </details>
+        <details>
+          <summary>수납함 크기를 바꾸거나 고정하려면요?</summary>
+          <div class="a">
+            <p>수납함을 오른쪽 클릭하고 ‘크기 조정’을 고른 다음 모서리를 끌어요. 60%부터 160%까지 돼요.</p>
+            <p>같은 메뉴에서 ‘위치 고정’과 ‘최상단에 두기’도 켤 수 있어요.</p>
+          </div>
+        </details>
+        <details>
+          <summary>화면 아래 장면을 숨기려면요?</summary>
+          <div class="a">
+            <p>장면을 오른쪽 클릭하고 ‘장면 치우기’를 골라요. 다시 놓으려면 메뉴 막대의 Omnibus 메뉴에서 ‘장면 놓기’를 눌러요.</p>
+          </div>
+        </details>
+        <details>
+          <summary>창 전환에 썸네일이 안 보여요.</summary>
+          <div class="a">
+            <p>썸네일을 보려면 화면 기록 권한이 필요해요. <span class="path">설정 › 도구</span>의 ‘화면 기록 권한’에서 ‘허용하기…’를 누른 다음, <span class="path">시스템 설정 › 개인정보 보호 및 보안 › 화면 및 시스템 오디오 기록</span>(macOS 14에서는 ‘화면 기록’)에서 Omnibus를 켜 주세요. 켠 뒤에는 Omnibus를 다시 열어야 할 수 있어요.</p>
+            <p>권한이 없으면 썸네일 대신 앱 아이콘으로 보여 줘요. 스크린샷 단축키도 같은 권한을 써요.</p>
+          </div>
+        </details>
+        <details>
+          <summary>번역이 안 돼요.</summary>
+          <div class="a">
+            <p>번역은 macOS 15 이상에서 쓸 수 있어요. 처음 쓰는 언어는 macOS가 언어 자료를 내려받을지 물어볼 수 있어요.</p>
+          </div>
+        </details>
+        <details>
+          <summary>다른 Mac에서 구입한 것을 복원하려면요?</summary>
+          <div class="a">
+            <p><span class="path">설정 › 상점</span>에서 ‘구입 복원’을 눌러요. 같은 Apple 계정을 쓰는 Mac이면 복원돼요.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="boards-head">
+        <h3>커뮤니티</h3>
+        <p>궁금한 점, 바라는 기능, 꾸민 바탕화면을 나눠 주세요.</p>
+      </div>
+      <div class="boards">
+        <a class="board" href="/community/?board=qna">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L3.5 21l1.4-4.8A8.5 8.5 0 1 1 21 12z"/><path d="M10 9.6a2.1 2.1 0 1 1 3.1 1.8c-.7.4-1.1.9-1.1 1.8"/><path d="M12 16.2h.01"/></svg></span>
+          <b>문의하기</b>
+          <span>쓰다가 막히는 점을 물어봐요. 비밀글로도 쓸 수 있어요.</span>
+          <span class="go">게시판 열기 →</span>
+        </a>
+        <a class="board" href="/community/?board=ideas">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2v.2h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></span>
+          <b>기능 추가 요청</b>
+          <span>다음 버스에 태웠으면 하는 기능을 알려 주세요.</span>
+          <span class="go">게시판 열기 →</span>
+        </a>
+        <a class="board" href="/community/?board=free">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M19 9h1a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-1v3l-3.5-3H12"/></svg></span>
+          <b>자유게시판</b>
+          <span>Omnibus 이야기든 다른 이야기든 편하게요.</span>
+          <span class="go">게시판 열기 →</span>
+        </a>
+        <a class="board" href="/community/?board=showcase">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><circle cx="8.5" cy="9" r="1.6"/><path d="m21 15-5-5-8 8"/></svg></span>
+          <b>어떻게 꾸몄어요</b>
+          <span>내 바탕화면을 사진으로 보여 주세요.</span>
+          <span class="go">게시판 열기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 개인정보 한눈에 -->
+  <section class="section" aria-labelledby="privacy-t">
+    <div class="wrap">
+      <div class="privacy-box">
+        <span class="shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <div>
+          <h2 id="privacy-t">개인정보는 모으지 않아요</h2>
+          <ul>
+            <li>회원가입도 로그인도 없어요. 파일, 메모, 할 일, 설정은 이 Mac 안에만 있어요.</li>
+            <li>번역은 Mac 안에서 하고, 창 썸네일과 스크린샷도 Mac 밖으로 나가지 않아요.</li>
+            <li>AI 사용량은 Mac에 남은 기록만 읽고, 아무것도 보내지 않아요.</li>
+            <li>결제는 Apple이 처리해요. Omnibus는 결제 정보를 받지 않아요.</li>
+          </ul>
+          <a href="/privacy/">개인정보처리방침 자세히 보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 마지막 -->
+  <section class="final" aria-labelledby="final-t">
+    <div class="wrap">
+      <img class="final-icon" src="/assets/icon-192.png" width="88" height="88" alt="">
+      <h2 id="final-t">자, 출발해요.</h2>
+      <p>무료로 받아서 바로 써 볼 수 있어요. macOS 14 이상에서 돌아가요.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6844397064">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M5 19.5h14"/></svg>
+          App Store에서 받기
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-links" aria-label="바닥 메뉴">
+      <a href="/privacy/">개인정보처리방침</a>
+      <a href="/community/">커뮤니티</a>
+      <a href="/community/?board=qna">문의하기</a>
+      <a href="#help">도움말</a>
+      <a href="/en/" hreflang="en" lang="en">English</a>
+    </nav>
+    <p class="biz">상호 <a href="https://hueeng.com" rel="me">후엥(Hueeng)</a> · 대표 이현우 · 사업자등록번호 474-26-01971 · 서울특별시 관악구 신림동 412-109 B01호 · 문의 <a href="mailto:hi@hueeng.com">hi@hueeng.com</a></p>
+    <p>© 2026 <a href="https://hueeng.com">후엥(Hueeng)</a> · Omnibus</p>
+    <p class="tm">Apple, Mac, macOS, App Store는 Apple Inc.의 상표예요. 이 페이지에 나오는 그 밖의 제품 이름은 각 소유자의 상표예요.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 화면 글은 i18n.js, 동작은 community.js. 사용자가 쓴 글은 textContent 로만 넣는다(innerHTML 금지 — Trusted Types 로 강제) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script'">
+<title>Omnibus 커뮤니티</title>
+<meta name="description" content="Omnibus 사용자 커뮤니티 — 문의하기, 기능 추가 요청, 자유게시판, 바탕화면 꾸미기 자랑. 가입 없이 별명과 비밀번호만으로 글을 쓸 수 있어요.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161B" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="/community/icon.svg">
+<link rel="stylesheet" href="/community/community.css?v=20261211">
+<script src="/community/i18n.js?v=20261211" defer></script>
+<script src="/community/community.js?v=20261211" defer></script>
+<link rel="canonical" href="https://omnibus.hueeng.com/community/"><meta name="author" content="후엥(Hueeng) · 이현우"><meta name="publisher" content="후엥(Hueeng) hueeng.com"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:locale" content="ko_KR"><meta property="og:type" content="website"><meta property="og:site_name" content="Omnibus · 후엥(Hueeng)"><meta property="og:title" content="Omnibus 커뮤니티"><meta property="og:description" content="Omnibus 사용자 커뮤니티 — 문의하기, 기능 추가 요청, 자유게시판, 바탕화면 꾸미기 자랑. 가입 없이 별명과 비밀번호만으로 글을 쓸 수 있어요."><meta property="og:url" content="https://omnibus.hueeng.com/community/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://hueeng.com/#organization", "name": "후엥", "alternateName": ["Hueeng", "후엥컴퍼니", "Hueeng Company"], "url": "https://hueeng.com", "email": "hi@hueeng.com", "founder": {"@type": "Person", "name": "이현우", "alternateName": ["Hyeonu Lee", "LeeHueeng"]}, "address": {"@type": "PostalAddress", "streetAddress": "신림동 412-109 B01호", "addressLocality": "관악구", "addressRegion": "서울특별시", "addressCountry": "KR"}, "vatID": "474-26-01971", "sameAs": ["https://github.com/LeeHueeng", "https://apps.apple.com/kr/developer/id1858238879", "https://play.google.com/store/apps/developer?id=Hueeng"]}, {"@type": "WebSite", "@id": "https://omnibus.hueeng.com/community/#website", "url": "https://omnibus.hueeng.com/community/", "name": "Omnibus", "inLanguage": "ko-KR", "publisher": {"@id": "https://hueeng.com/#organization"}, "description": "Omnibus 사용자 커뮤니티 — 문의하기, 기능 추가 요청, 자유게시판, 바탕화면 꾸미기 자랑. 가입 없이 별명과 비밀번호만으로 글을 쓸 수 있어요."}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">본문으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/community/" data-nav><img src="/community/icon.svg" width="30" height="30" alt=""><span data-i18n="meta.title">Omnibus 커뮤니티</span></a>
+    <div class="header-tools">
+      <a class="home-link" href="/" data-i18n="nav.home">Omnibus 소개</a>
+      <label class="lang-picker">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+        <span class="sr-only" data-i18n="lang.label">언어</span>
+        <select id="lang-select">
+          <option value="ko" lang="ko">한국어</option>
+          <option value="en" lang="en">English</option>
+          <option value="ja" lang="ja">日本語</option>
+          <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Omnibus 커뮤니티</p>
+    <h1 data-i18n="hero.title">함께 이야기해요</h1>
+    <p class="lead" data-i18n="hero.lead">궁금한 점을 묻고, 바라는 기능을 제안하고, 꾸민 바탕화면을 자랑해 보세요. 가입 없이 별명과 비밀번호만으로 글을 쓸 수 있어요.</p>
+  </div>
+</section>
+
+<nav class="wrap boards" aria-label="게시판" data-i18n-attr="aria-label:boards.label">
+  <ul class="board-tabs" id="board-tabs">
+    <li><a href="/community/" data-nav data-board=""><span data-i18n="board.all">전체</span><span class="tab-count"></span></a></li>
+    <li><a href="/community/?board=qna" data-nav data-board="qna"><span data-i18n="board.qna">문의하기</span><span class="tab-count"></span></a></li>
+    <li><a href="/community/?board=ideas" data-nav data-board="ideas"><span data-i18n="board.ideas">기능 추가 요청</span><span class="tab-count"></span></a></li>
+    <li><a href="/community/?board=free" data-nav data-board="free"><span data-i18n="board.free">자유게시판</span><span class="tab-count"></span></a></li>
+    <li><a href="/community/?board=showcase" data-nav data-board="showcase"><span data-i18n="board.showcase">어떻게 꾸몄어요</span><span class="tab-count"></span></a></li>
+  </ul>
+</nav>
+
+<main id="main" class="wrap main" tabindex="-1">
+  <noscript><p class="notice" data-i18n="noscript">커뮤니티를 보려면 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+
+  <!-- 글 목록 -->
+  <section id="view-list" aria-labelledby="list-heading">
+    <div class="list-head">
+      <h2 id="list-heading" tabindex="-1">전체</h2>
+      <p class="board-desc" id="board-desc">모든 게시판의 새 글이에요.</p>
+    </div>
+    <div class="toolbar">
+      <form class="search" id="search-form" role="search">
+        <label for="search-input" class="sr-only" data-i18n="list.searchLabel">글 검색</label>
+        <input id="search-input" name="q" type="search" maxlength="50" autocomplete="off" enterkeyhint="search"
+               placeholder="제목·내용·별명" data-i18n-attr="placeholder:list.searchPlaceholder">
+        <button class="btn" type="submit" data-i18n="list.searchButton">검색</button>
+      </form>
+      <a class="btn primary" id="write-link" href="/community/?write=1" data-nav>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg>
+        <span data-i18n="list.write">글쓰기</span>
+      </a>
+    </div>
+    <p class="search-status" id="search-status" hidden>
+      <span id="search-result"></span>
+      <a href="/community/" data-nav id="clear-search" data-i18n="list.clearSearch">검색 지우기</a>
+    </p>
+    <div class="status" id="list-status" role="status" aria-live="polite"></div>
+    <ul class="post-list" id="post-list" aria-label="글 목록" data-i18n-attr="aria-label:list.label"></ul>
+    <nav class="pager" id="pager" aria-label="페이지" data-i18n-attr="aria-label:pager.label" hidden></nav>
+  </section>
+
+  <!-- 글 보기(내용은 community.js 가 그린다) -->
+  <section id="view-post" hidden></section>
+
+  <!-- 글쓰기 -->
+  <section id="view-write" aria-labelledby="write-heading" hidden>
+    <a class="back" href="/community/" data-nav id="write-back"><span aria-hidden="true">←</span> <span data-i18n="post.back">목록으로</span></a>
+    <h2 class="view-title" id="write-heading" tabindex="-1" data-i18n="write.title">글쓰기</h2>
+    <form class="form-card" id="write-form" novalidate>
+      <div class="field">
+        <label for="w-board" data-i18n="write.board">게시판</label>
+        <select id="w-board" name="board">
+          <option value="qna" data-i18n="board.qna">문의하기</option>
+          <option value="ideas" data-i18n="board.ideas">기능 추가 요청</option>
+          <option value="free" data-i18n="board.free">자유게시판</option>
+          <option value="showcase" data-i18n="board.showcase">어떻게 꾸몄어요</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="w-title" data-i18n="write.subject">제목</label>
+        <input id="w-title" name="title" type="text" maxlength="100" autocomplete="off" required>
+      </div>
+      <div class="field">
+        <label for="w-body" data-i18n="write.body">내용</label>
+        <textarea id="w-body" name="body" rows="10" maxlength="5000" required aria-describedby="w-body-count"></textarea>
+        <p class="counter" id="w-body-count">0 / 5000</p>
+      </div>
+      <div class="field" id="w-secret-field" hidden>
+        <label class="check"><input type="checkbox" id="w-secret" name="secret" value="1" aria-describedby="w-secret-hint"> <span data-i18n="write.secret">비밀글로 쓰기</span></label>
+        <p class="hint" id="w-secret-hint" data-i18n="write.secretHint">나와 운영자만 볼 수 있어요. 결제·버그처럼 개인적인 문의에 쓰세요.</p>
+      </div>
+      <div class="field" id="w-photos-field" role="group" aria-labelledby="w-photos-label" hidden>
+        <span class="label" id="w-photos-label" data-i18n="write.photos">사진 (선택)</span>
+        <div class="photo-picker">
+          <button class="btn" type="button" id="w-photos-button" aria-describedby="w-photos-hint">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 8"/></svg>
+            <span data-i18n="write.addPhotos">사진 고르기</span>
+          </button>
+          <span class="photo-count" id="w-photo-count" aria-live="polite">0/4장</span>
+          <input class="sr-only" id="w-photos" type="file" accept="image/*" multiple tabindex="-1" aria-hidden="true">
+        </div>
+        <p class="hint" id="w-photos-hint" data-i18n="write.photosHint">4장까지 올릴 수 있어요. 위치 같은 사진 속 정보는 지우고, 크기를 줄여서 올려요.</p>
+        <ul class="previews" id="w-previews"></ul>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="w-nick" data-i18n="write.nickname">별명 (선택)</label>
+          <input id="w-nick" name="nickname" type="text" maxlength="20" autocomplete="nickname" aria-describedby="w-nick-hint">
+          <p class="hint" id="w-nick-hint" data-i18n="write.nicknameHint">비워 두면 ‘익명’으로 올라가요.</p>
+        </div>
+        <div class="field">
+          <label for="w-pass" data-i18n="write.password">비밀번호</label>
+          <input id="w-pass" name="password" type="password" minlength="4" maxlength="64" autocomplete="new-password" required aria-describedby="w-pass-hint">
+          <p class="hint" id="w-pass-hint" data-i18n="write.passwordHint">글을 지울 때 필요해요. 4자 이상으로 정해 주세요.</p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="w-lang" data-i18n="write.lang">글 언어</label>
+        <select id="w-lang" name="lang">
+          <option value="ko" lang="ko">한국어</option>
+          <option value="en" lang="en">English</option>
+          <option value="ja" lang="ja">日本語</option>
+          <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+        </select>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="w-website" data-i18n="write.honeypot">이 칸은 비워 두세요</label>
+        <input id="w-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <p class="form-error" id="w-error" role="alert" hidden></p>
+      <p class="agree" id="w-agree">올리면 커뮤니티 규칙과 개인정보처리방침에 따라 공개되고 관리돼요.</p>
+      <div class="actions">
+        <button class="btn primary" type="submit" id="w-submit" data-i18n="write.submit">올리기</button>
+        <a class="btn ghost" href="/community/" data-nav id="w-cancel" data-i18n="write.cancel">취소</a>
+      </div>
+    </form>
+  </section>
+</main>
+
+<aside class="wrap rules" id="rules" aria-labelledby="rules-heading">
+  <div class="rules-card">
+    <h2 id="rules-heading" data-i18n="rules.title">커뮤니티 규칙</h2>
+    <ul id="rules-list">
+      <li>광고·홍보·도배 글은 올리지 마세요. 알리지 않고 지워요.</li>
+      <li>전화번호·주소·이메일·계정 같은 개인정보는 내 것이든 남의 것이든 올리지 마세요.</li>
+      <li>불법이거나 음란한 내용, 욕설·괴롭힘·차별은 안 돼요.</li>
+      <li>다른 사람의 사진이나 글을 허락 없이 올리지 마세요.</li>
+      <li>서로 다른 세 사람이 신고한 글·댓글은 자동으로 숨겨지고, 운영자가 확인한 뒤 다시 보이거나 지워져요.</li>
+      <li>규칙을 어긴 글은 운영자가 숨기거나 지울 수 있어요.</li>
+    </ul>
+    <p id="rules-contact">내 글의 비밀번호를 잊었거나 삭제를 원하면 글 주소와 함께 <a href="mailto:hi@hueeng.com">hi@hueeng.com</a>로 알려 주세요.</p>
+  </div>
+</aside>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="사이트 정보" data-i18n-attr="aria-label:footer.label">
+      <a href="/privacy/" id="privacy-link" data-i18n="footer.privacy">개인정보처리방침</a>
+      <a href="mailto:hi@hueeng.com"><span data-i18n="footer.contact">문의</span> hi@hueeng.com</a>
+    </nav>
+    <small class="biz" lang="ko">상호 <a href="https://hueeng.com" rel="me">후엥(Hueeng)</a> · 대표 이현우 · 사업자등록번호 474-26-01971 · 서울특별시 관악구 신림동 412-109 B01호 · 문의 <a href="mailto:hi@hueeng.com">hi@hueeng.com</a></small>
+    <small class="copy">© 2026 후엥(Hueeng)</small>
+  </div>
+</footer>
+
+<!-- 지우기(비밀번호) -->
+<dialog id="dlg-delete" aria-labelledby="dlg-delete-title">
+  <form id="dlg-delete-form" novalidate>
+    <h2 id="dlg-delete-title">글 지우기</h2>
+    <p class="desc" data-i18n="dlg.deleteDesc">쓸 때 정한 비밀번호를 넣어 주세요. 지운 글은 되살릴 수 없어요.</p>
+    <div class="field">
+      <label for="dlg-delete-pass" data-i18n="secret.password">비밀번호</label>
+      <input id="dlg-delete-pass" type="password" maxlength="64" autocomplete="current-password" required>
+    </div>
+    <p class="form-error" id="dlg-delete-error" role="alert" hidden></p>
+    <div class="dialog-actions">
+      <button class="btn ghost" type="button" data-close data-i18n="dlg.cancel">취소</button>
+      <button class="btn danger" type="submit" data-i18n="dlg.deleteConfirm">지우기</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- 신고 -->
+<dialog id="dlg-report" aria-labelledby="dlg-report-title">
+  <form id="dlg-report-form" novalidate>
+    <h2 id="dlg-report-title" data-i18n="dlg.reportTitle">신고하기</h2>
+    <p class="desc" data-i18n="dlg.reportDesc">어떤 문제인지 골라 주세요. 서로 다른 세 사람이 신고하면 운영자가 확인할 때까지 숨겨져요.</p>
+    <fieldset class="reasons">
+      <legend data-i18n="dlg.reportReason">신고 사유</legend>
+      <label><input type="radio" name="reason" value="spam"> <span data-i18n="reason.spam">광고·도배</span></label>
+      <label><input type="radio" name="reason" value="abuse"> <span data-i18n="reason.abuse">욕설·괴롭힘·차별</span></label>
+      <label><input type="radio" name="reason" value="personal"> <span data-i18n="reason.personal">개인정보 노출</span></label>
+      <label><input type="radio" name="reason" value="illegal"> <span data-i18n="reason.illegal">불법·음란물</span></label>
+      <label><input type="radio" name="reason" value="other"> <span data-i18n="reason.other">기타</span></label>
+    </fieldset>
+    <div class="field">
+      <label for="dlg-report-detail" data-i18n="dlg.reportDetail">자세한 내용 (선택)</label>
+      <textarea id="dlg-report-detail" rows="3" maxlength="300"></textarea>
+    </div>
+    <p class="form-error" id="dlg-report-error" role="alert" hidden></p>
+    <div class="dialog-actions">
+      <button class="btn ghost" type="button" data-close data-i18n="dlg.cancel">취소</button>
+      <button class="btn primary" type="submit" data-i18n="dlg.reportSubmit">신고하기</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" aria-hidden="true" hidden></div>
+<div class="sr-only" id="announcer" role="status" aria-live="polite"></div>
+</body>
+</html>

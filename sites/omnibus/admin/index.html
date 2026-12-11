@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<!-- 이 페이지와 /api/admin/* 은 Cloudflare Access(이메일 코드) 뒤에 있다. 서버도 Access 토큰을 직접 확인한다. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script'">
+<meta name="referrer" content="no-referrer">
+<title>Omnibus 커뮤니티 관리</title>
+<link rel="icon" type="image/svg+xml" href="/community/icon.svg">
+<link rel="stylesheet" href="/admin/admin.css?v=20261211">
+<script src="/admin/admin.js?v=20261211" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="/admin/" data-nav><span id="brand-title">Omnibus 커뮤니티 관리</span></a>
+    <div class="who"><span id="who"></span> <a href="/community/" target="_blank" rel="noopener">커뮤니티 열기 ↗</a></div>
+  </div>
+  <nav class="wrap tabs" aria-label="관리 메뉴">
+    <a href="/admin/?view=reported" data-nav data-view="reported">신고 들어온 것</a>
+    <a href="/admin/?view=hidden" data-nav data-view="hidden">숨긴 것</a>
+    <a href="/admin/?view=unanswered" data-nav data-view="unanswered">답 없는 문의</a>
+    <a href="/admin/?view=recent" data-nav data-view="recent">최근 글·댓글</a>
+    <a href="/admin/?view=notice" data-nav data-view="notice">공지 쓰기</a>
+  </nav>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+  <noscript><p class="banner error">자바스크립트를 켜 주세요.</p></noscript>
+  <p class="banner" id="banner" role="alert" hidden></p>
+  <div id="view"></div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

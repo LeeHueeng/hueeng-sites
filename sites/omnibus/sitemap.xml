@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://omnibus.hueeng.com/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omnibus.hueeng.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omnibus.hueeng.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omnibus.hueeng.com/en/"/>
+  </url>
+  <url>
+    <loc>https://omnibus.hueeng.com/en/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omnibus.hueeng.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omnibus.hueeng.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omnibus.hueeng.com/en/"/>
+  </url>
+  <url>
+    <loc>https://omnibus.hueeng.com/privacy/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omnibus.hueeng.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omnibus.hueeng.com/privacy/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omnibus.hueeng.com/privacy/en/"/>
+  </url>
+  <url>
+    <loc>https://omnibus.hueeng.com/privacy/en/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omnibus.hueeng.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omnibus.hueeng.com/privacy/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omnibus.hueeng.com/privacy/en/"/>
+  </url>
+  <url>
+    <loc>https://omnibus.hueeng.com/community/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+</urlset>

@@ -7,7 +7,8 @@
 |---|---|---|
 | jomhae.hueeng.com | `sites/jomhae/` | 이 저장소 |
 | hanjang.hueeng.com | `sites/hanjang/` | 이 저장소 |
-| deskbox.hueeng.com | `sites/deskbox/` | 이 저장소 (맥 앱 DeskBox 소개·지원 `/`·`/en/`, 개인정보 `/privacy/`·`/privacy/en/`. App Store Connect 의 지원·개인정보 URL 이 이 주소를 가리킨다) |
+| omnibus.hueeng.com | `sites/omnibus/` | 이 저장소 (맥 앱 Omnibus(옛 DeskBox) 소개·도움말 `/`·`/en/`(`#help`), 개인정보 `/privacy/`·`/privacy/en/`, 커뮤니티 `/community/`, 커뮤니티 관리 `/admin/`(밖에서는 Cloudflare Access). `/api/` 는 cloudflared 가 커뮤니티 API 로 보낸다 — 사이트는 쓰지 않는다) |
+| deskbox.hueeng.com | (없음 — nginx 가 308) | 옛 이름. 모든 경로를 같은 경로의 `https://omnibus.hueeng.com` 으로 영구 이동한다(앱의 도움말 링크 `/#help`·`/en/#help` 포함). `sites/deskbox/` 는 더 이상 서빙하지 않는다 |
 | lastblock.hueeng.com | `sites/lastblock/` | 이 저장소 (게임 소개만. 지원·개인정보 문서는 게임 서버 `survival.hueeng.com/legal/`, `survival.hueeng.com/` 루트는 Cloudflare 리다이렉트 규칙으로 이 사이트) |
 | vidomaker.hueeng.com | `sites/vidomaker/` | 이 저장소 (뚝딱무비 앱 소개. 웹 편집기 `vido.hueeng.com`·약관 `vido-api.hueeng.com` 은 뚝딱무비 자체 배포) |
 | car.hueeng.com | `sites/car/` → 서브모듈 [LeeHueeng/simcha-site](https://github.com/LeeHueeng/simcha-site) | simcha-site 저장소 (GitHub Pages `leehueeng.github.io/simcha-site/` 도 같은 파일) |

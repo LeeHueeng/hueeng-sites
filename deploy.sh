@@ -77,6 +77,11 @@ check() {  # 호스트 경로 기대코드
   code=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: $1" "http://127.0.0.1:$PORT$2" || true)
   if [ "$code" = "$3" ]; then log "ok   $1$2 -> $code"; else echo "FAIL $1$2 -> $code (expected $3)"; fail=1; fi
 }
+check_redirect() {  # 호스트 경로 기대코드 기대Location — 옮긴 주소는 상태 코드와 옮겨 갈 주소를 함께 본다
+  local got
+  got=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' -H "Host: $1" "http://127.0.0.1:$PORT$2" || true)
+  if [ "$got" = "$3 $4" ]; then log "ok   $1$2 -> $got"; else echo "FAIL $1$2 -> $got (expected $3 $4)"; fail=1; fi
+}
 check jomhae.hueeng.com / 200
 check jomhae.hueeng.com /f/test 200
 check jomhae.hueeng.com /.well-known/apple-app-site-association 200
@@ -103,11 +108,20 @@ check vidomaker.hueeng.com /terms 200
 check vidomaker.hueeng.com /terms/2026-11-18 200
 check lastblock.hueeng.com /legal/terms.html 200
 check passport.hueeng.com /naver3eea2962cade5b83940183dd3224d099.html 200
-check deskbox.hueeng.com / 200
-check deskbox.hueeng.com /en/ 200
-check deskbox.hueeng.com /privacy/ 200
-check deskbox.hueeng.com /privacy/en/ 200
-check deskbox.hueeng.com /robots.txt 200
+check omnibus.hueeng.com / 200
+check omnibus.hueeng.com /en/ 200
+check omnibus.hueeng.com /privacy/ 200
+check omnibus.hueeng.com /privacy/en/ 200
+check omnibus.hueeng.com /robots.txt 200
+check omnibus.hueeng.com /sitemap.xml 200
+check omnibus.hueeng.com /community/ 200
+check omnibus.hueeng.com /community/community.js 200
+check omnibus.hueeng.com /admin/ 200
+check_redirect deskbox.hueeng.com / 308 https://omnibus.hueeng.com/
+check_redirect deskbox.hueeng.com /en/ 308 https://omnibus.hueeng.com/en/
+check_redirect deskbox.hueeng.com /privacy/ 308 https://omnibus.hueeng.com/privacy/
+check_redirect deskbox.hueeng.com /privacy/en/ 308 https://omnibus.hueeng.com/privacy/en/
+check_redirect deskbox.hueeng.com /robots.txt 308 https://omnibus.hueeng.com/robots.txt
 if curl -s -H 'Host: passport.hueeng.com' "http://127.0.0.1:$PORT/" | grep -q 'leehueeng.github.io/phototravelmap-site'; then
   echo "FAIL passport.hueeng.com / still has github.io URLs (sub_filter)"; fail=1
 fi
