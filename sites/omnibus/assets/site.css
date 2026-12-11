@@ -332,6 +332,12 @@ figcaption { font-size: 14px; color: var(--ink-3); margin-top: 10px; }
 .legend li { font-size: 14px; background: var(--bg-2); border-radius: 999px; padding: 4px 12px; color: var(--ink-2); }
 .legend b { color: var(--ink); font-weight: 800; }
 
+/* 배경화면 견본 */
+.walls { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.walls img { width: 100%; border-radius: 12px; background: #46578F; }
+.walls figcaption { margin-top: 6px; font-weight: 700; color: var(--ink-2); }
+@media (max-width: 560px) { .walls { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
 /* 메뉴 막대 */
 .menubar-shot { max-width: 420px; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); background: #F4F3F7; }
 .pills { display: grid; gap: 10px; margin-top: 20px; }
@@ -346,6 +352,8 @@ figcaption { font-size: 14px; color: var(--ink-3); margin-top: 10px; }
 .gadget h4 { font-size: 17.5px; font-weight: 800; margin-bottom: 4px; }
 .gadget p { font-size: 15.5px; color: var(--ink-2); }
 .gadget.span2 { grid-column: span 2; }
+.gadget-grid .gadget { min-width: 0; }
+.gadget-grid .shot { margin-bottom: 14px; }
 .battery { display: grid; grid-template-columns: 1fr 260px; gap: 22px; align-items: center; margin-top: 14px; }
 .battery .shot { background: #8483B0; }
 .battery.solo { grid-template-columns: minmax(0, 1fr); }
