@@ -46,7 +46,7 @@
 
 <main id="main" class="doc">
   <h1>Omnibus Privacy Policy</h1>
-  <p class="meta"><span><b>Effective</b> 2026-12-11</span><span>Applies to the Omnibus macOS app and this website (omnibus.hueeng.com).</span></p>
+  <p class="meta"><span><b>Effective</b> 2026-12-15</span><span>Applies to the Omnibus macOS app and this website (omnibus.hueeng.com).</span></p>
 
   <p class="lede"><strong>The Omnibus app does not collect personal data.</strong> There is no sign-up or login, and the files you put in drawers, your notes, to-dos and settings are all processed and stored only on this Mac. Translation happens on this Mac too, and events from a calendar you connect are read only on this Mac. The app connects to the internet on its own only when you play a YouTube video in the music gadget, and when the Website gadget opens an address you typed. What the community board on our website stores when you post is described separately in section 16.</p>
 
@@ -77,7 +77,7 @@
   </nav>
 
   <h2 class="sec" id="p1"><span class="n">1</span>Personal data we collect</h2>
-  <p>None. The Omnibus app has no accounts and sends no information — name, email, phone number, location or anything else — to any server. The app does not communicate with Hueeng’s servers. It connects to the internet on its own only to play YouTube videos in the music gadget (section 7) and to open the address you typed in the Website gadget (section 8); in both cases Hueeng receives none of the information exchanged. In-app purchases are handled by Apple (section 12).</p>
+  <p>None. The Omnibus app has no accounts and sends no information — name, email, phone number, location or anything else — to any server. The app does not communicate with Hueeng’s servers. It connects to the internet on its own only to play YouTube videos in the music gadget (section 7), to open the address you typed in the Website gadget (section 8) and to fetch the weather (section 3); in every case Hueeng receives none of the information exchanged. In-app purchases are handled by Apple (section 12).</p>
   <p>The only server Hueeng runs is for the community board on this website. What it stores when you post is described in section 16.</p>
 
   <h2 class="sec" id="p2"><span class="n">2</span>Your files</h2>
@@ -88,6 +88,8 @@
 
   <h2 class="sec" id="p3"><span class="n">3</span>Information about this Mac</h2>
   <p>To draw the scene along the bottom of the screen and the menu bar status, Omnibus reads CPU, memory and storage usage, and battery level and charging state. The battery gadget also reads battery health, cycle count and temperature, and the names and battery levels of connected wireless mice, keyboards and trackpads, on this Mac. Network speed is calculated only from the amount of data (byte counts) this Mac’s wired and wireless network interfaces have sent and received; Omnibus does not read where you connected or what was transferred. These values are used only to draw on screen and to show notifications on this Mac, and are never transmitted. Only the state of the scene — what has been built and grown — is saved in the app’s settings on this Mac.</p>
+  <p><b>Battery of Bluetooth devices.</b> To show the battery of AirPods and of connected Bluetooth mice and keyboards, and only if you allow the Bluetooth permission, Omnibus reads battery levels from the Bluetooth signals that nearby devices broadcast. The values (device name and level) are used only to draw the battery gadget and the menu bar. So that you can choose which devices appear in the menu bar, only the names of devices seen before are saved in the app’s settings on this Mac. Omnibus does not record a list or the location of nearby devices and sends nothing anywhere.</p>
+  <p><b>Weather.</b> If you use the weather gadget or a wallpaper that follows the weather, Omnibus fetches the forecast for the city you chose from the public forecast service of the Norwegian Meteorological Institute (MET Norway, <code>api.met.no</code>). The request contains only the coordinates of that city (rounded to two decimal places, about 1 km) and the app’s name and version. Omnibus does not use this Mac’s location (Location Services). If you have not chosen a city it starts from the name of this Mac’s time zone (for example, Seoul), and when you search for a city by name, the name you type is sent to Apple’s maps service to be turned into coordinates. As with any internet connection, MET Norway and Apple can see your IP address; each follows its own privacy policy. Hueeng receives none of this.</p>
 
   <h2 class="sec" id="p4"><span class="n">4</span>Translation</h2>
   <p>Translation runs on this Mac using Apple’s translation (macOS 15 or later). Omnibus never sends the text you translate to Omnibus or Hueeng servers. The first time you use a language, macOS may download language data from Apple; macOS handles that download.</p>
@@ -96,6 +98,7 @@
   <h2 class="sec" id="p5"><span class="n">5</span>Window switcher and screenshots</h2>
   <p>To show a thumbnail of each app’s latest window, the window switcher (⌥⇥) captures window images using the Screen Recording permission you grant. Thumbnails are drawn in memory only; they are never saved to a file or sent anywhere. Without the permission, the switcher shows app icons only.</p>
   <p>The screenshot shortcuts capture the screen only when you take a screenshot, save the image in a drawer (Omnibus’s storage folder on this Mac) and copy it to the clipboard. Screenshots are never sent anywhere.</p>
+  <p>Scrolling capture takes several images of the area you chose while it scrolls and joins them into one image on this Mac. If you turn on “Auto-scroll”, Omnibus uses the Accessibility permission you grant to send scroll input to that area for you. The permission is used only to send scrolling; it is not used to read other apps’ contents or your keystrokes. Without the permission, scrolling the area yourself works just the same.</p>
 
   <h2 class="sec" id="p6"><span class="n">6</span>Cache cleaner and AI usage</h2>
   <p>The cache cleaner and AI usage work only after you grant access to your home folder (or a folder inside it).</p>
@@ -155,7 +158,7 @@
 
   <h2 class="sec" id="p12"><span class="n">12</span>In-app purchases</h2>
   <p>Omnibus Pro and skins are sold as in-app purchases on the App Store. Apple handles payment; neither Omnibus nor Hueeng receives payment details such as card numbers, or your Apple Account information. The app only checks with Apple’s StoreKit what you have purchased, to unlock it. Restoring purchases is also handled by Apple through your Apple Account.</p>
-  <p>The free version’s daily counts (window switches, translations, screenshots, cache cleanups) are recorded only in the app’s settings on this Mac and are never transmitted.</p>
+  <p>The free version’s daily counts (translations, screenshots, cache cleanups) are recorded only in the app’s settings on this Mac and are never transmitted.</p>
 
   <h2 class="sec" id="p13"><span class="n">13</span>Permissions</h2>
   <div class="table-wrap">
@@ -163,9 +166,11 @@
       <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
       <tbody>
         <tr><td>Files and folders you choose</td><td data-label="Purpose">Used to access files you drag into or out of drawers, and music files or folders you add to “Music”. A security-scoped bookmark is stored on this Mac so the same music can be opened again next time. The folders you choose for Screenshot Collection, old-download cleanup and Tidy Desktop, the home folder you allow for the cache cleaner and AI usage, and the files and folders you choose for “Open File or Folder” buttons in Shortcut Buttons are remembered the same way.</td></tr>
-        <tr><td>Screen Recording</td><td data-label="Purpose">Used for window switcher thumbnails and the screenshot shortcuts, only if you allow it in System Settings. Captured images are handled only on this Mac, as described in section 5.</td></tr>
-        <tr><td>Internet connection</td><td data-label="Purpose">Used to play YouTube videos in the music gadget, and when the Website gadget opens an address you typed. In-app purchases and restores are handled by the App Store.</td></tr>
+        <tr><td>Screen Recording</td><td data-label="Purpose">Used for window switcher thumbnails and the screenshot shortcuts (including scrolling capture), only if you allow it in System Settings. Captured images are handled only on this Mac, as described in section 5.</td></tr>
+        <tr><td>Internet connection</td><td data-label="Purpose">Used to play YouTube videos in the music gadget, when the Website gadget opens an address you typed, and to fetch the weather (section 3). In-app purchases and restores are handled by the App Store.</td></tr>
         <tr><td>Local Network</td><td data-label="Purpose">Used when the Website gadget opens an address on your own network, such as a home server’s monitoring page (section 8).</td></tr>
+        <tr><td>Bluetooth</td><td data-label="Purpose">Used only to read the battery of AirPods and of connected Bluetooth mice and keyboards (section 3). Everything else works if you decline.</td></tr>
+        <tr><td>Accessibility</td><td data-label="Purpose">Requested only when you turn on “Auto-scroll” in scrolling capture, and used only to send scroll input to the area you chose (section 5).</td></tr>
         <tr><td>Calendars</td><td data-label="Purpose">Requested only when you click “Connect” in the Calendar gadget, and used only to read and show your events (section 9).</td></tr>
         <tr><td>Automation (System Events)</td><td data-label="Purpose">Used only if you complete “Set Up…” to use Shut Down or Restart in Auto Shutdown (section 11).</td></tr>
         <tr><td>Notifications</td><td data-label="Purpose">Shows local notifications on this Mac when a focus or break session of the focus timer ends, for the battery charge alert, when storage space runs low, when a long-running AI task finishes, 5 minutes before an Auto Shutdown, and when an Auto Shutdown could not be carried out or a schedule was canceled. These are not remote push notifications, and each feature still works if you decline.</td></tr>
@@ -220,7 +225,7 @@
   <h2 class="sec" id="p20"><span class="n">20</span>Contact</h2>
   <p>For privacy questions, please post on the community’s <a href="/community/?board=qna&amp;lang=en">Questions board</a>. Private posts can be read only by you and the moderators.</p>
 
-  <p class="eff">Effective date: 2026-12-11</p>
+  <p class="eff">Effective date: 2026-12-15</p>
 </main>
 
 <footer class="foot">
