@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=20261224">
 <meta name="theme-color" content="#FBF6EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15161A" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="index,follow">
@@ -46,9 +46,9 @@
 
 <main id="main" class="doc">
   <h1>Omnibus Privacy Policy</h1>
-  <p class="meta"><span><b>Effective</b> 2026-12-15</span><span>Applies to the Omnibus macOS app and this website (omnibus.hueeng.com).</span></p>
+  <p class="meta"><span><b>Effective</b> 2026-12-24</span><span>Applies to the Omnibus macOS app and this website (omnibus.hueeng.com).</span></p>
 
-  <p class="lede"><strong>The Omnibus app does not collect personal data.</strong> There is no sign-up or login, and the files you put in drawers, your notes, to-dos and settings are all processed and stored only on this Mac. Translation happens on this Mac too, and events from a calendar you connect are read only on this Mac. The app connects to the internet on its own only when you play a YouTube video in the music gadget, and when the Website gadget opens an address you typed. What the community board on our website stores when you post is described separately in section 16.</p>
+  <p class="lede"><strong>The Omnibus app does not collect personal data.</strong> There is no sign-up or login, and the files you put in drawers, your notes, to-dos and settings are all processed and stored only on this Mac. Translation happens on this Mac too, and events from a calendar you connect are read only on this Mac. The app connects to the internet on its own only when you play a YouTube video in the music gadget, when the Website gadget opens an address you typed, and to fetch the weather. What the community board on our website stores when you post is described separately in section 16.</p>
 
   <nav class="toc" aria-labelledby="toc-t">
     <h2 id="toc-t">Contents</h2>
@@ -97,6 +97,7 @@
 
   <h2 class="sec" id="p5"><span class="n">5</span>Window switcher and screenshots</h2>
   <p>To show a thumbnail of each app’s latest window, the window switcher (⌥⇥) captures window images using the Screen Recording permission you grant. Thumbnails are drawn in memory only; they are never saved to a file or sent anywhere. Without the permission, the switcher shows app icons only.</p>
+  <p>Quitting the selected app with Q is carried out by a small script (<code>Omnibus Quit.applescript</code>) that you save yourself during “Set Up…” and that Omnibus runs. The script only asks the app you selected to quit; it never forces it to quit, does not read that app’s contents and does not use the Automation permission. The file is saved in your scripts folder (<code>~/Library/Application Scripts/com.hueeng.deskbox</code>). If you delete it, Omnibus can no longer quit other apps.</p>
   <p>The screenshot shortcuts capture the screen only when you take a screenshot, save the image in a drawer (Omnibus’s storage folder on this Mac) and copy it to the clipboard. Screenshots are never sent anywhere.</p>
   <p>Scrolling capture takes several images of the area you chose while it scrolls and joins them into one image on this Mac. If you turn on “Auto-scroll”, Omnibus uses the Accessibility permission you grant to send scroll input to that area for you. The permission is used only to send scrolling; it is not used to read other apps’ contents or your keystrokes. Without the permission, scrolling the area yourself works just the same.</p>
 
@@ -131,7 +132,8 @@
     <li>When a site asks for a name and password in a login prompt and “Remember on this Mac” is on (it is on at first), that name and password are saved in this Mac’s keychain. If you turn it off, they are remembered only until you quit the app.</li>
     <li>Opening an address on your own network (for example, a home server’s monitoring page) uses the macOS Local Network permission.</li>
     <li>If an address on your own network uses a self-made certificate and you choose “Open Anyway”, a value that identifies that certificate (its fingerprint) is stored in the app’s data on this Mac.</li>
-    <li>Camera and microphone requests from pages are denied, and files are not downloaded. Links that open a new window are handed to your default browser.</li>
+    <li>When you click a file on a page, Omnibus asks where to save it and saves it there. Until the download is complete the file is kept in the app’s temporary folder on this Mac, and it is not sent anywhere else. Files that a page hands out without a click are not downloaded. When you upload a file to a page, only the file you choose is sent to that site.</li>
+    <li>Camera and microphone requests from pages are denied. Links that open a new window are handed to your default browser.</li>
     <li>The address and name you enter, the zoom level and the auto-reload interval are stored only in the app’s data on this Mac. With Auto Reload on, Omnibus connects to that address again at the interval you set.</li>
   </ul>
 
@@ -157,15 +159,15 @@
   </ul>
 
   <h2 class="sec" id="p12"><span class="n">12</span>In-app purchases</h2>
-  <p>Omnibus Pro and skins are sold as in-app purchases on the App Store. Apple handles payment; neither Omnibus nor Hueeng receives payment details such as card numbers, or your Apple Account information. The app only checks with Apple’s StoreKit what you have purchased, to unlock it. Restoring purchases is also handled by Apple through your Apple Account.</p>
-  <p>The free version’s daily counts (translations, screenshots, cache cleanups) are recorded only in the app’s settings on this Mac and are never transmitted.</p>
+  <p>Omnibus Pro, skins and skin packs are sold as in-app purchases on the App Store. Apple handles payment; neither Omnibus nor Hueeng receives payment details such as card numbers, or your Apple Account information. The app only checks with Apple’s StoreKit what you have purchased, to unlock it. Restoring purchases is also handled by Apple through your Apple Account.</p>
+  <p>The free version’s daily counts (translations, screenshots, cache cleanups) are recorded only in the app’s settings on this Mac and are never transmitted. Which skins you chose from a Pick Any pack is also stored only in the app’s settings on this Mac.</p>
 
   <h2 class="sec" id="p13"><span class="n">13</span>Permissions</h2>
   <div class="table-wrap">
     <table>
       <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
       <tbody>
-        <tr><td>Files and folders you choose</td><td data-label="Purpose">Used to access files you drag into or out of drawers, and music files or folders you add to “Music”. A security-scoped bookmark is stored on this Mac so the same music can be opened again next time. The folders you choose for Screenshot Collection, old-download cleanup and Tidy Desktop, the home folder you allow for the cache cleaner and AI usage, and the files and folders you choose for “Open File or Folder” buttons in Shortcut Buttons are remembered the same way.</td></tr>
+        <tr><td>Files and folders you choose</td><td data-label="Purpose">Used to access files you drag into or out of drawers, and music files or folders you add to “Music”. A security-scoped bookmark is stored on this Mac so the same music can be opened again next time. The folders you choose for Screenshot Collection, old-download cleanup and Tidy Desktop, the home folder you allow for the cache cleaner and AI usage, and the files and folders you choose for “Open File or Folder” buttons in Shortcut Buttons are remembered the same way. The place you choose for a file downloaded in the Website gadget, and a file you choose to upload to a page, are accessed only that once and are not remembered.</td></tr>
         <tr><td>Screen Recording</td><td data-label="Purpose">Used for window switcher thumbnails and the screenshot shortcuts (including scrolling capture), only if you allow it in System Settings. Captured images are handled only on this Mac, as described in section 5.</td></tr>
         <tr><td>Internet connection</td><td data-label="Purpose">Used to play YouTube videos in the music gadget, when the Website gadget opens an address you typed, and to fetch the weather (section 3). In-app purchases and restores are handled by the App Store.</td></tr>
         <tr><td>Local Network</td><td data-label="Purpose">Used when the Website gadget opens an address on your own network, such as a home server’s monitoring page (section 8).</td></tr>
@@ -173,7 +175,7 @@
         <tr><td>Accessibility</td><td data-label="Purpose">Requested only when you turn on “Auto-scroll” in scrolling capture, and used only to send scroll input to the area you chose (section 5).</td></tr>
         <tr><td>Calendars</td><td data-label="Purpose">Requested only when you click “Connect” in the Calendar gadget, and used only to read and show your events (section 9).</td></tr>
         <tr><td>Automation (System Events)</td><td data-label="Purpose">Used only if you complete “Set Up…” to use Shut Down or Restart in Auto Shutdown (section 11).</td></tr>
-        <tr><td>Notifications</td><td data-label="Purpose">Shows local notifications on this Mac when a focus or break session of the focus timer ends, for the battery charge alert, when storage space runs low, when a long-running AI task finishes, 5 minutes before an Auto Shutdown, and when an Auto Shutdown could not be carried out or a schedule was canceled. These are not remote push notifications, and each feature still works if you decline.</td></tr>
+        <tr><td>Notifications</td><td data-label="Purpose">Shows local notifications on this Mac when a focus or break session of the focus timer ends, for the battery charge alert, when storage space runs low, when a long-running AI task finishes, 5 minutes before an Auto Shutdown, when an Auto Shutdown could not be carried out or a schedule was canceled, and when a file could not be downloaded in the Website gadget. These are not remote push notifications, and each feature still works if you decline.</td></tr>
         <tr><td>Login items</td><td data-label="Purpose">Omnibus registers itself as a login item only if you turn on “Launch at login” in Settings.</td></tr>
       </tbody>
     </table>
@@ -182,6 +184,7 @@
 
   <h2 class="sec" id="p14"><span class="n">14</span>Notes, to-dos and settings</h2>
   <p>Notes, to-do lists, calendar countdowns, focus timer history, translation gadget text, your Shortcut Buttons, Website gadget addresses, furniture placement and settings are stored only in the app’s data on this Mac. They are not synced to iCloud or other devices.</p>
+  <p>If you turn on “Show on the lock screen too” for a wallpaper, Omnibus saves a still of that wallpaper as an image file in the app’s data on this Mac and sets it as your Mac’s wallpaper. So that it can be put back when you turn this off, the location of your previous wallpaper file and how it was fitted are noted in the app’s settings on this Mac; that picture is not sent anywhere. This is off to begin with.</p>
 
   <h2 class="sec" id="p15"><span class="n">15</span>Analytics and advertising</h2>
   <p>The Omnibus app itself uses no analytics tools, advertising SDKs or tracking technologies. The pages of this website contain no analytics, ads or tracking scripts either. Ads and measurement in YouTube videos are handled by YouTube under the Google Privacy Policy. Ads and measurement on pages shown in the Website gadget are handled by those sites under their own policies.</p>
@@ -214,7 +217,7 @@
 
   <h2 class="sec" id="p17"><span class="n">17</span>Retention and deletion</h2>
   <p>App data stays on this Mac until you delete it in the app or remove the app’s data. Depending on how the app is removed, its storage folder may be deleted with it, so please move files out of your drawers to the desktop or another folder before deleting the app. Community board information is kept and deleted according to the periods in section 16.</p>
-  <p>The following live outside the app’s data and may remain after you delete the app. Please click “Disconnect” before deleting the app to remove the entry and files added by “Connect Claude Code” (section 6). Sign-in names and passwords saved with “Remember on this Mac” in the Website gadget (section 8) remain in the macOS keychain, and the script installed for Auto Shutdown (section 11) remains in your scripts folder.</p>
+  <p>The following live outside the app’s data and may remain after you delete the app. Please click “Disconnect” before deleting the app to remove the entry and files added by “Connect Claude Code” (section 6). Sign-in names and passwords saved with “Remember on this Mac” in the Website gadget (section 8) remain in the macOS keychain, and the scripts installed for Auto Shutdown (section 11) and for Q in the window switcher (section 5) remain in your scripts folder. If “Show on the lock screen too” (section 14) is on, please turn it off before deleting the app, so that your Mac’s wallpaper goes back to what it was.</p>
 
   <h2 class="sec" id="p18"><span class="n">18</span>Children’s privacy</h2>
   <p>The Omnibus app collects no personal data, so this policy applies equally to users of all ages. Use of YouTube is subject to the age requirements in the YouTube Terms of Service, and use of sites you open in the Website gadget is subject to those sites’ terms.</p>
@@ -225,7 +228,7 @@
   <h2 class="sec" id="p20"><span class="n">20</span>Contact</h2>
   <p>For privacy questions, please post on the community’s <a href="/community/?board=qna&amp;lang=en">Questions board</a>. Private posts can be read only by you and the moderators.</p>
 
-  <p class="eff">Effective date: 2026-12-15</p>
+  <p class="eff">Effective date: 2026-12-24</p>
 </main>
 
 <footer class="foot">
