@@ -99,10 +99,12 @@ check lastblock.hueeng.com /sitemap.xml 200
 check vidomaker.hueeng.com / 200
 check vidomaker.hueeng.com /robots.txt 200
 check vidomaker.hueeng.com /sitemap.xml 200
+check vidomaker.hueeng.com /app-ads.txt 200
 check fly.hueeng.com / 200
 check fly.hueeng.com /server.js 404
 check passport.hueeng.com / 200
 check passport.hueeng.com /terms.html 200
+check passport.hueeng.com /app-ads.txt 200
 check hanjang.hueeng.com /terms/ 200
 check vidomaker.hueeng.com /terms 200
 check vidomaker.hueeng.com /terms/2026-11-18 200
